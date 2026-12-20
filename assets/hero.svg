@@ -1,40 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
-<title id="t">HERUMES — The Curious Engineer's Workshop</title>
-<desc id="d">A midnight digital workshop with a glowing animated orbital engine.</desc>
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080D19"/><stop offset=".58" stop-color="#10182A"/><stop offset="1" stop-color="#171328"/></linearGradient>
- <linearGradient id="a"><stop stop-color="#7CF7D4"/><stop offset=".52" stop-color="#A8B5FF"/><stop offset="1" stop-color="#FFC978"/></linearGradient>
- <radialGradient id="core"><stop stop-color="#E4FFF8"/><stop offset=".25" stop-color="#7CF7D4"/><stop offset=".72" stop-color="#3B7F91"/><stop offset="1" stop-color="#172B48"/></radialGradient>
- <radialGradient id="glow"><stop stop-color="#64F0D0" stop-opacity=".3"/><stop offset="1" stop-color="#64F0D0" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9BAFD4" stroke-opacity=".075"/></pattern>
- <filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1200" height="390" rx="24" fill="url(#bg)"/><rect width="1200" height="390" rx="24" fill="url(#grid)"/>
-<circle cx="985" cy="185" r="245" fill="url(#glow)"/>
-<path d="M0 318C190 278 330 370 520 334S850 246 1200 305V390H0Z" fill="#0A1020" opacity=".6"/>
-<g fill="#D8E8FF"><circle cx="62" cy="57" r="1.5"/><circle cx="262" cy="42" r="1"/><circle cx="438" cy="91" r="1.2"/><circle cx="594" cy="45" r="1"/><circle cx="728" cy="78" r="1.4"/><circle cx="1124" cy="63" r="1.3"/><circle cx="1142" cy="282" r="1"/><circle cx="842" cy="331" r="1.2"/></g>
-<g font-family="ui-monospace,Menlo,Consolas,monospace">
- <rect x="58" y="43" width="205" height="27" rx="13.5" fill="#17273A" stroke="#7CF7D4" stroke-opacity=".4"/>
- <circle cx="75" cy="56.5" r="3.5" fill="#7CF7D4"/>
- <text x="88" y="60.5" fill="#B8FCEB" font-size="10.5" letter-spacing="1.7">WORKSHOP // ONLINE</text>
- <text x="58" y="151" fill="#F3F6FF" font-size="68" font-weight="800" letter-spacing="-3">HERUMES</text>
- <path d="M61 169h123" stroke="url(#a)" stroke-width="3" stroke-linecap="round"/>
- <text x="58" y="213" fill="#E3EAF7" font-size="25" font-weight="600">Making useful things out of</text>
- <text x="58" y="247" fill="#7CF7D4" font-size="25" font-weight="600">curious ideas.</text>
- <text x="60" y="298" fill="#A5B4D0" font-size="12" letter-spacing="2.2">PYTHON / AI / APIS / AUTOMATION / EXPERIMENTS</text>
- <text x="847" y="49" fill="#9AABC8" font-size="9.5" letter-spacing="2">FIG. 01 — THE TRANSMUTATION ENGINE</text>
- <text x="847" y="337" fill="#7A8CA9" font-size="9" letter-spacing="1.8">CURIOSITY IN · SOMETHING USEFUL OUT</text>
-</g>
-<g transform="translate(984 190)">
- <circle r="151" fill="none" stroke="#8EA6CB" stroke-opacity=".1"/><circle r="126" fill="none" stroke="#8EA6CB" stroke-opacity=".14" stroke-dasharray="2 9"/>
- <circle r="101" fill="none" stroke="#7CF7D4" stroke-opacity=".18"/><circle r="79" fill="none" stroke="#A8B5FF" stroke-opacity=".18" stroke-dasharray="4 8"/>
- <ellipse rx="132" ry="47" fill="none" stroke="#7CF7D4" stroke-opacity=".8" transform="rotate(-29)"/>
- <ellipse rx="112" ry="39" fill="none" stroke="#A8B5FF" stroke-opacity=".75" transform="rotate(48)"/>
- <ellipse rx="91" ry="31" fill="none" stroke="#FFC978" stroke-opacity=".65" transform="rotate(90)"/>
- <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/><ellipse rx="132" ry="47" fill="none" stroke="#7CF7D4" stroke-width="1.6" stroke-dasharray="100 730"/><circle cx="132" r="5.5" fill="#7CF7D4" filter="url(#g)"/></g>
- <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="19s" repeatCount="indefinite"/><ellipse rx="112" ry="39" fill="none" stroke="#A8B5FF" stroke-width="1.5" stroke-dasharray="72 635"/><circle cx="112" r="4.5" fill="#C1C9FF" filter="url(#g)"/></g>
- <circle r="42" fill="#13283B" stroke="#7CF7D4" stroke-opacity=".7" stroke-width="1.4"/><circle r="32" fill="url(#core)" filter="url(#g)"/>
- <path d="M0-22 7-7 22 0 7 7 0 22-7 7-22 0-7-7Z" fill="#E8FFF7"/><circle r="5" fill="#173B4B"/>
-</g>
-<rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#A9C3E8" stroke-opacity=".18"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">HERUMES — Making useful things out of curious ideas</title>
+  <desc id="desc">A simple idea enters a small machine, is transformed, and exits as a built thing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d19"/><stop offset=".58" stop-color="#10182a"/><stop offset="1" stop-color="#171528"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#74f4d3"/><stop offset=".55" stop-color="#aab7ff"/><stop offset="1" stop-color="#ffc778"/></linearGradient>
+    <radialGradient id="core" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#dffff5"/><stop offset=".3" stop-color="#74f4d3"/><stop offset="1" stop-color="#19394a"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bafd4" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <filter id="glow" x="-200%" y="-200%" width="400%" height="400%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="softGlow" x="-200%" y="-200%" width="400%" height="400%"><feGaussianBlur stdDeviation="12"/></filter>
+    <path id="travelPath" d="M806 213 L1060 213"/>
+  </defs>
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+  <circle cx="946" cy="205" r="246" fill="#63eacb" opacity=".055" filter="url(#softGlow)"/>
+  <path d="M0 318C190 278 330 370 520 334S850 246 1200 305V390H0Z" fill="#0a1020" opacity=".6"/>
+  <rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#a9c3e8" stroke-opacity=".18"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="58" y="43" width="212" height="27" rx="13.5" fill="#172a3a" stroke="#74f4d3" stroke-opacity=".45"/>
+    <circle cx="75" cy="56.5" r="3.5" fill="#74f4d3"/>
+    <text x="89" y="60" fill="#b8fceb" font-size="10" letter-spacing="1.5">INDEPENDENTLY CURIOUS</text>
+  </g>
+  <text x="58" y="151" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-3" fill="#f3f6ff">HERUMES</text>
+  <path d="M61 169h128" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="58" y="213" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="#e3eaf7">Making useful things out of</text>
+  <text x="58" y="247" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="#74f4d3">curious ideas.</text>
+  <text x="60" y="303" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.7" fill="#a5b4d0">PYTHON / AI / APIS / AUTOMATION / EXPERIMENTS</text>
+  <path d="M632 58V332" stroke="#91a8cc" stroke-opacity=".18"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="680" y="49" fill="#9aabc8" font-size="9.5" letter-spacing="1.7">THE IDEA ENGINE</text>
+    <text x="680" y="337" fill="#7a8ca9" font-size="9" letter-spacing="1.6">IDEA IN / TRANSFORM / BUILT THING OUT</text>
+  </g>
+  <g>
+    <rect x="680" y="158" width="126" height="112" rx="15" fill="#122130" stroke="#74f4d3" stroke-opacity=".72"/>
+    <circle cx="743" cy="191" r="15" fill="none" stroke="#74f4d3" stroke-width="2"/>
+    <path d="M735 207h16m-13 4h10" stroke="#74f4d3" stroke-width="2" stroke-linecap="round"/>
+    <path d="M739 189c2-5 8-5 10 0" fill="none" stroke="#d6fff3" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="706" y="244" font-family="ui-monospace, monospace" font-size="10" fill="#c8f2e9" letter-spacing=".6">RAW IDEA</text>
+    <rect x="1060" y="158" width="126" height="112" rx="15" fill="#2a231e" stroke="#ffc778" stroke-opacity=".78"/>
+    <path d="M1123 180l20 11-20 12-20-12Z" fill="#5b432a" stroke="#ffc778" stroke-width="1.5"/>
+    <path d="M1103 191v22l20 12 20-12v-22m-20 12v22" fill="none" stroke="#ffc778" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="1080" y="244" font-family="ui-monospace, monospace" font-size="10" fill="#f7ddb8" letter-spacing=".2">BUILT THING</text>
+  </g>
+  <path d="M806 213H1060" stroke="#526d83" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <path d="M806 213H1060" stroke="#74f4d3" stroke-width="1" opacity=".2"/>
+  <g fill="none" stroke="#90a9bd" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"><path d="M834 207l6 6-6 6"/><path d="M1040 207l6 6-6 6"/></g>
+  <g>
+    <circle cx="934" cy="213" r="88" fill="#0e1929" stroke="#8ea6c7" stroke-opacity=".55" stroke-width="1.5"/>
+    <circle cx="934" cy="213" r="77" fill="none" stroke="#74f4d3" stroke-opacity=".24" stroke-width="1.5"/>
+    <circle cx="934" cy="213" r="68" fill="none" stroke="#aab7ff" stroke-opacity=".28" stroke-dasharray="2 8"/>
+    <path d="M934 136a77 77 0 0 1 65 36" fill="none" stroke="#aab7ff" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M934 290a77 77 0 0 1-66-37" fill="none" stroke="#74f4d3" stroke-opacity=".5" stroke-width="2"/>
+    <g fill="#a9bed7" opacity=".85"><circle cx="934" cy="133" r="2.6"/><circle cx="990" cy="157" r="2.6"/><circle cx="1014" cy="213" r="2.6"/><circle cx="990" cy="269" r="2.6"/><circle cx="934" cy="293" r="2.6"/><circle cx="878" cy="269" r="2.6"/><circle cx="854" cy="213" r="2.6"/><circle cx="878" cy="157" r="2.6"/></g>
+    <path d="M934 158 981 185 981 240 934 267 887 240 887 185Z" fill="#172b3b" stroke="#74f4d3" stroke-opacity=".55" stroke-width="1.4"/>
+    <circle cx="934" cy="213" r="36" fill="#0b1d2a" stroke="#74f4d3" stroke-opacity=".55" stroke-width="1.8"/>
+    <circle cx="934" cy="213" r="27" fill="url(#core)" opacity=".18"><animate attributeName="opacity" dur="4.8s" repeatCount="indefinite" values=".18;.18;.75;.75;.18" keyTimes="0;.35;.43;.60;1"/></circle>
+    <circle cx="934" cy="213" r="31" fill="none" stroke="#74f4d3" stroke-width="1.4" opacity=".5">
+      <animate attributeName="stroke" dur="4.8s" repeatCount="indefinite" values="#74f4d3;#74f4d3;#ffc778;#ffc778;#74f4d3" keyTimes="0;.35;.48;.60;1"/>
+      <animate attributeName="stroke-width" dur="4.8s" repeatCount="indefinite" values="1.4;1.4;2.6;1.4;1.4" keyTimes="0;.35;.48;.60;1"/>
+    </circle>
+    <g transform="rotate(0 934 213)" fill="none" stroke="#74f4d3" stroke-width="4" stroke-linecap="round">
+      <path d="M934 192l8-9M953 213h10M934 234l-8 9"/>
+      <animateTransform attributeName="transform" type="rotate" additive="replace" dur="4.8s" repeatCount="indefinite" values="0 934 213;0 934 213;360 934 213;360 934 213" keyTimes="0;.36;.60;1"/>
+      <animate attributeName="stroke" dur="4.8s" repeatCount="indefinite" values="#74f4d3;#74f4d3;#ffc778;#ffc778;#74f4d3" keyTimes="0;.36;.48;.60;1"/>
+    </g>
+  </g>
+  <g>
+    <g opacity="1">
+      <rect x="890" y="105" width="88" height="22" rx="11" fill="#142a33" stroke="#74f4d3" stroke-opacity=".6"/>
+      <text x="912" y="120" font-family="ui-monospace, monospace" font-size="8.5" fill="#a5eadb" letter-spacing=".8">READY</text>
+      <animate attributeName="opacity" dur="4.8s" repeatCount="indefinite" values="1;1;0;0;1;1" keyTimes="0;.34;.37;.60;.63;1"/>
+    </g>
+    <g opacity="0">
+      <rect x="882" y="105" width="104" height="22" rx="11" fill="#392d20" stroke="#ffc778" stroke-opacity=".75"/>
+      <text x="897" y="120" font-family="ui-monospace, monospace" font-size="8.5" fill="#ffe0ad" letter-spacing=".5">PROCESSING</text>
+      <animate attributeName="opacity" dur="4.8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.34;.37;.60;.63;1"/>
+    </g>
+  </g>
+  <g filter="url(#glow)" opacity="0">
+    <circle cx="0" cy="0" r="8" fill="#74f4d3" opacity=".28"/>
+    <circle cx="0" cy="0" r="4.8" fill="#74f4d3" stroke="#effffb" stroke-width="1.3">
+      <animate attributeName="fill" dur="4.8s" repeatCount="indefinite" values="#74f4d3;#74f4d3;#ffc778;#ffc778;#ffc778" keyTimes="0;.36;.60;.90;1"/>
+    </circle>
+    <animateMotion dur="4.8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;.01;.30;.50;.70;1;1" keyTimes="0;.04;.36;.48;.60;.90;1"><mpath href="#travelPath"/></animateMotion>
+    <animate attributeName="opacity" dur="4.8s" repeatCount="indefinite" values="0;1;1;1;0;0" keyTimes="0;.04;.88;.92;.93;1"/>
+  </g>
 </svg>
