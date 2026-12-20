@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-labelledby="t d">
+<title id="t">The workshop loop</title><desc id="d">Notice, prototype, break and learn, then ship. Repeat as needed.</desc>
+<defs><linearGradient id="l"><stop stop-color="#7CF7D4"/><stop offset=".55" stop-color="#A8B5FF"/><stop offset="1" stop-color="#FFC978"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="170" rx="18" fill="#0D1423" stroke="#A9C3E8" stroke-opacity=".18"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace">
+<text x="28" y="28" fill="#879AB9" font-size="10" letter-spacing="2">THE WORKSHOP LOOP / REPEAT AS NEEDED</text>
+<path d="M130 91H1068" stroke="#34455F" stroke-width="2"/><path d="M130 91H1068" stroke="url(#l)" stroke-width="2" stroke-dasharray="8 12"/>
+<g><rect x="39" y="53" width="235" height="76" rx="12" fill="#14293A" stroke="#7CF7D4" stroke-opacity=".7"/><circle cx="70" cy="91" r="17" fill="#7CF7D4" fill-opacity=".14" stroke="#7CF7D4"/><text x="70" y="95" text-anchor="middle" font-size="11" fill="#B8FCEB">01</text><text x="99" y="86" font-size="13" fill="#F2F6FF" font-weight="700">NOTICE</text><text x="99" y="105" font-size="10" fill="#9FB0CA">find the interesting problem</text></g>
+<g><rect x="335" y="53" width="235" height="76" rx="12" fill="#191F38" stroke="#A8B5FF" stroke-opacity=".7"/><circle cx="366" cy="91" r="17" fill="#A8B5FF" fill-opacity=".14" stroke="#A8B5FF"/><text x="366" y="95" text-anchor="middle" font-size="11" fill="#D9DEFF">02</text><text x="395" y="86" font-size="13" fill="#F2F6FF" font-weight="700">PROTOTYPE</text><text x="395" y="105" font-size="10" fill="#AEB7D2">make the idea tangible</text></g>
+<g><rect x="631" y="53" width="235" height="76" rx="12" fill="#242033" stroke="#D0A6FF" stroke-opacity=".7"/><circle cx="662" cy="91" r="17" fill="#D0A6FF" fill-opacity=".14" stroke="#D0A6FF"/><text x="662" y="95" text-anchor="middle" font-size="11" fill="#E8D5FF">03</text><text x="691" y="86" font-size="13" fill="#F2F6FF" font-weight="700">BREAK / LEARN</text><text x="691" y="105" font-size="10" fill="#B9ADC9">keep the lesson, fix the thing</text></g>
+<g><rect x="927" y="53" width="235" height="76" rx="12" fill="#2A2927" stroke="#FFC978" stroke-opacity=".75"/><circle cx="958" cy="91" r="17" fill="#FFC978" fill-opacity=".14" stroke="#FFC978"/><text x="958" y="95" text-anchor="middle" font-size="11" fill="#FFE2B0">04</text><text x="987" y="86" font-size="13" fill="#F2F6FF" font-weight="700">SHIP</text><text x="987" y="105" font-size="10" fill="#C8B9A5">put something useful into orbit</text></g>
+<g fill="#7CF7D4"><path d="M291 85l8 6-8 6z"/><path d="M587 85l8 6-8 6z"/><path d="M883 85l8 6-8 6z"/></g>
+</g></svg>
