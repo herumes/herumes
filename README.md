@@ -32,6 +32,18 @@ Most of my tinkering lives somewhere between **software, AI, APIs, automation, a
 
 My favourite kind of project starts with a question that won't leave me alone. I prototype, learn where the edges are, and try to leave the codebase (and the idea) better than I found them.
 
+## 🕹️ The Little Arcade
+
+<a href="https://herumes.github.io/herumes/">
+  <img src="./docs/arcade-card.svg" alt="Play The Little Errand, a hand-drawn platform adventure. Collect star-seeds and find the little door." width="100%" />
+</a>
+
+<p align="center">
+  **[PLAY THE LITTLE ERRAND ↗](https://herumes.github.io/herumes/)**
+  <br/>
+  <sub>A tiny hand-drawn platform game. Collect five star-seeds per trail, dodge the brambles, and wake the workshop lantern.</sub>
+</p>
+
 ## 🛰️ A few doors into my GitHub
 
 - **[Browse the repositories](https://github.com/herumes?tab=repositories)** — the full collection of experiments and projects.
