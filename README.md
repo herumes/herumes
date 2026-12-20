@@ -1,24 +1,52 @@
-## Hi there! I'm Hermes "herumes" Trismegistus 👋
+<p align="center">
+  <img src="./assets/hero.svg" alt="HERUMES — making useful things out of curious ideas. An orbital engine glows in a digital workshop." width="100%" />
+</p>
 
-![Visitor Badge](https://komarev.com/ghpvc/?username=herumes&color=blueviolet&label=You+are+visitor+%23&style=for-the-badge)
+<p align="center">
+  <code>INDEPENDENTLY CURIOUS</code> &nbsp;·&nbsp; <code>OCCASIONALLY OVER-ENGINEERING</code> &nbsp;·&nbsp; <code>ALWAYS EXPERIMENTING</code>
+</p>
 
-Welcome to my GitHub profile! I'm passionate about coding and always looking for new challenges. 
+---
 
-### New to Python?
+## ✦ Hey, I'm Hermes.
 
-Get started with Python quickly! Just run this command in your Windows PowerShell:
-```shell
-powershell -Command "Invoke-WebRequest -Uri https://raw.githubusercontent.com/herumes/herumes/main/setup.bat -OutFile setup.bat"
-```
-Then, execute `setup.bat` to create a pre-configured Python project tailored to your needs.
+I go by **`herumes`** around here. I like taking a curious idea, pulling it apart, and seeing what can be built from it.
 
-### Skills
+Most of my tinkering lives somewhere between **software, AI, APIs, automation, and developer tools**. Sometimes that turns into a useful project. Sometimes it turns into a very educational bug. Both count.
 
-![Skill Icons](https://skillicons.dev/icons?i=py,js,git,github,gradle,java,ai,idea,jenkins,html,css,md,maven,prisma,stackoverflow,vscode,regex,bots,aws,mongodb,gcp)
+## ⚗️ What's on the workbench
 
-### GitHub Stats
+| Area | Ingredients |
+|:--|:--|
+| **Languages** | Python · JavaScript · Java |
+| **Things I like building** | API integrations · AI-powered tools · bots · automation · small developer utilities |
+| **Tools in the toolbox** | Git · GitHub · VS Code · Jenkins · Prisma · MongoDB · AWS · Google Cloud |
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=herumes&show_icons=true&title_color=blueviolet&bg_color=00000000&icon_color=blueviolet&hide_border=true&text_color=AFE1AF&card_width=350)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=herumes&layout=compact&title_color=blueviolet&bg_color=00000000&icon_color=blueviolet&hide_border=true&text_color=AFE1AF&card_width=350)
+*The list is a snapshot of what I explore—not a claim that I use every tool in every project.*
 
-*"The lips of wisdom are closed except to the ears of the understanding" ~ Hermes Trismegistus*
+## 🧪 The workshop loop
+
+<p align="center">
+  <img src="./assets/process.svg" alt="Notice, prototype, break and learn, then ship. Repeat." width="100%" />
+</p>
+
+My favourite kind of project starts with a question that won't leave me alone. I prototype, learn where the edges are, and try to leave the codebase (and the idea) better than I found them.
+
+## 🛰️ A few doors into my GitHub
+
+- **[Browse the repositories](https://github.com/herumes?tab=repositories)** — the full collection of experiments and projects.
+- **[Python project starter](https://github.com/herumes/herumes/blob/main/setup.bat)** — a small Windows bootstrapper for getting a preconfigured Python project going.
+- **[GitHubCDN](https://github.com/herumes/GitHubCDN)** — a project focused on turning a GitHub repository into a CDN.
+- **[ShuttleAI](https://github.com/shuttleai)** — one of the communities in my GitHub orbit; its [Python SDK](https://github.com/shuttleai/shuttleai-python) is a useful place to explore API tooling.
+
+## 📡 Find me in the code
+
+The easiest place to find what I'm exploring next is right here: **[github.com/herumes](https://github.com/herumes)**.
+
+<p align="center">
+  <em>“Stay curious. Make the thing. Learn from the parts that catch fire.”</em>
+</p>
+
+<p align="center">
+  <sub>END OF TRANSMISSION // THE WORKSHOP IS NEVER REALLY CLOSED</sub>
+</p>
