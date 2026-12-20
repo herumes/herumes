@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="HERUMES — making useful things out of curious ideas. An orbital engine glows in a digital workshop." width="100%" />
+  <img src="./assets/hero.svg" alt="HERUMES idea engine: a mint spark enters as a raw idea, turns amber inside the machine, and exits as a built thing." width="100%" />
 </p>
 
 <p align="center">
